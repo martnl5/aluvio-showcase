@@ -8,6 +8,10 @@ ALUVIO is a Dutch wellness brand for people 40+, with a supplement web shop and 
 
 **Tech:** Shopify (Liquid), Flutter, Riverpod, Supabase, Shopify Storefront API, Node.js
 
+## bol.com
+
+<img src="screenshots/bol-product.png" width="320">
+
 ## App screenshots
 
 <img src="screenshots/01-home.png" width="220">
